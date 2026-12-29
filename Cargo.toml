@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.90"
 description = "Horizontal dHash in Rust for comparing image brightness changes from left to right."
+keywords = ["dhash", "difference-hash", "imagehash", "image-hashing", "image-similarity"]
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/3esmit/rust-dhash"
 
